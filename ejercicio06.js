@@ -1,0 +1,10 @@
+async function spriteCharizard() {
+    try {
+        const res = await fetch("https://pokeapi.co/api/v2/pokemon/charizard");
+        const data = await res.json();
+        console.log("URL Sprite Charizard:", data.sprites.front_default);
+    } catch (error) {
+        console.error(error);
+    }
+}
+spriteCharizard();

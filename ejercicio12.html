@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio 19 - Ejercicio 12</title>
+</head>
+<body>
+    <h1>Ejercicio 12</h1>
+    <p>Abre la consola del navegador (Presiona F12 y ve a la pestaña "Console") para ver los resultados.</p>
+    
+    <script src="ejercicio12.js"></script>
+
+    <script>
+        window.onload = function() {
+            console.warn("--- Ejecutando prueba automática del Ejercicio 12 ---");
+            if (typeof statsBase === 'function') {
+                statsBase('charizard'); 
+                statsBase('pikachu');
+            } else {
+                console.error("Error: No se encontró la función statsBase(). Revisa tu archivo ejercicio12.js");
+            }
+        };
+    </script>
+
+</body>
+</html>

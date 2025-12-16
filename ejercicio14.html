@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 14: App Paginada</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; text-align: center; background-color: #f0f0f0; }
+        h1 { color: #333; }
+        #cards-container { 
+            display: flex; 
+            gap: 20px; 
+            justify-content: center; 
+            margin: 20px auto;
+            min-height: 250px; 
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #3b4cca;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        button:hover:not(:disabled) {
+            background-color: #2a3b9e;
+        }
+    </style>
+</head>
+<body>
+    <h1>Galería Pokémon (3 en 3)</h1>
+    
+    <div id="app-container">
+        <div id="cards-container"></div>
+        
+        <div style="margin-top: 20px;">
+            <button id="btn-prev" onclick="prevGroup()">Anterior</button>
+            <button id="btn-next" onclick="nextGroup()">Siguiente</button>
+        </div>
+    </div>
+
+    <script src="ejercicio14.js"></script>
+</body>
+</html>
